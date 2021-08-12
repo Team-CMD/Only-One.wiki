@@ -1,5 +1,5 @@
 ## 📃 Introduce for GUI_BoardGame
-  > 해당 프로젝트는 **Team CMD**의 활동중 하나인 `SPTJ`의 결과물입니다.
+  > 해당 프로젝트는 **Team CMD**의 활동 중 하나인 `SPTJ-BoardGame`의 결과물을 추가 보완하는 Summer Vacation 프로젝트입니다.
   ### Goal of Project
    >> 컴퓨터와 1:1로 플레이할 수 있는 보드게임을 GUI형태로 구현해보는 프로젝트입니다.
 ___ 
