@@ -1,4 +1,3 @@
----  
 ## 📚 [**HOME**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki)
 ## 🏷️ [**Configuration**]()
 ## 📕 [**Organization Chart**]()
