@@ -20,4 +20,4 @@ ___
    | Developer | **Leader** | develop | [HS980924](https://github.com/HS98094) |  
    | Developer | Member | develop | [CHO_MJ](https://github.com/cood5199) |  
    | Developer | Member | develop | [skm0619](https://github.com/skm0619) |
-   | Designer | Member | develop | [JH9892](https://github.com/JH9892) |  
+   | Designer | Member | desgin & Unit test | [JH9892](https://github.com/JH9892) |  
