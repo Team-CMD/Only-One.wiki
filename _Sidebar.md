@@ -2,7 +2,7 @@
 ## 🏷️ [**Configuration**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Configuration)
 ## 📕 [**Organization Chart**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Organization-Charts)
 ## 📒 [**Report**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Report)
-## 📗 [**Progress**]()
+## 📗 [**Progress**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Progress)
 ## 📘 [**Reference**]()
 
 ---  
