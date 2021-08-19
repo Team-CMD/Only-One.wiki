@@ -3,7 +3,7 @@
 ## 📕 [**Organization Chart**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Organization-Charts)
 ## 📒 [**Report**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Report)
 ## 📗 [**Progress**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Progress)
-## 📘 [**Reference**]()
+## 📘 [**Reference**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Reference)
 
 ---  
     HOME : 위키 메인 페이지
