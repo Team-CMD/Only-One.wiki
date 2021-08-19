@@ -1,5 +1,5 @@
 ## 📚 [**HOME**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki)
-## 🏷️ [**Configuration**]()
+## 🏷️ [**Configuration**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Configuration)
 ## 📕 [**Organization Chart**](https://github.com/Team-CMD/SPTJ-GUIGame/wiki/Organization-Charts)
 ## 📒 [**Report**]()
 ## 📗 [**Progress**]()
