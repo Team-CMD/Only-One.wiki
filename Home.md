@@ -12,13 +12,13 @@ ___
         * tkinter
         * py-installer
         * PIL
-        * Any other Modules
+        * Any other Modules..
 ___ 
 ## 💼 About Developer Team
 
   ### Cowork Position ▼
    | Category | Position | work | Github |  
    | :-----: | :-----: | :-----: | :----: |
-   | Developer | **Leader** | develop | [HS980924](https://github.com/HS98094) |  
-   | Developer | Member | develop | [skm0619](https://github.com/skm0619) |
-   | Designer | Member | desgin & Unit test | [JH9892](https://github.com/JH9892) |  
+   | Developer | **PM**, Development | Develop | [HS980924](https://github.com/HS98094) |  
+   | Developer | Development | Develop | [skm0619](https://github.com/skm0619) |
+   | Helper | Design, Testing | Desgin & Unit test | [JH9892](https://github.com/JH9892) |  
