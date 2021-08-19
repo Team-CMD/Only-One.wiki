@@ -21,4 +21,4 @@ ___
    | :-----: | :-----: | :-----: | :----: |
    | Developer | **PM**, Development | Develop | [HS980924](https://github.com/HS98094) |  
    | Developer | Development | Develop | [skm0619](https://github.com/skm0619) |
-   | Helper | Design, Testing | Desgin & Unit test | [JH9892](https://github.com/JH9892) |  
+   | Helper | Design, Testing | Desgin & Testing Manager | [JH9892](https://github.com/JH9892) |  
