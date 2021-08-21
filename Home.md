@@ -1,4 +1,4 @@
-![Wiki Logo](https://github.com/Team-CMD/SPTJ-GUIGame/blob/main/Resource/wiki_src/guigame.png)
+![Wiki Logo](https://github.com/Team-CMD/SPTJ-GUIGame/blob/main/Resource/wiki_src/guigame_wiki.png)
 
 ## 📃 Introduce for GUI_BoardGame
   > 해당 프로젝트는 **Team CMD**의 활동 중 하나인 `SPTJ-BoardGame`의 결과물을 추가 보완하는 Summer Vacation 프로젝트입니다.
