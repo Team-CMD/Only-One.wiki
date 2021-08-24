@@ -1,1 +1,11 @@
-# Configuration
+    전체 프로젝트에 대한 구성을 기록합니다.
+
+# 📑 Requirements (기능 요구서)
+1. 기능 1
+    - 세부 1
+    - 세부 2
+2. 기능 2
+    - 세부 1
+    - 세부 2
+
+# ⌨️ Screen FlowChart (화면 흐름도)
