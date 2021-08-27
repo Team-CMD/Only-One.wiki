@@ -18,7 +18,7 @@
 ### Skill Stack ▼
 	- Frontend : Python( Tkinter, PIL )
 	- Backend : Python( Tkinter )
-	- Design : - 재훈이가 사용한 프로그램 이름이 생각이 안남;;
+	- Design : Figma
 
 ## Ⅲ. 기능의 중요도 구분
 ------------------------------------------------------------------------------------------
