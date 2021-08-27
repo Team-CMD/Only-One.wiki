@@ -13,9 +13,9 @@
 
 ## 🎉 Part-time Period
     프로젝트 개발기간 : About 1months
-        1. function Development : 2weeks
-        2. Disign Development: 1weeks
-        3. error Edit & Feedback : 1weeks
+        1. function Development(기능 개발) : 2weeks
+        2. Disign Development(디자인 작업): 1weeks
+        3. error Edit & Feedback(오류 수정) : 1weeks
     etc...
 
 ## 🎉 Detail Schedule
