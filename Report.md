@@ -1,7 +1,6 @@
     프로젝트 진행에 대한 전체적인 과정을 기록한 페이지 입니다.
 
 # Ⅰ. 스케줄
-<h1 align='center'>Only-One Team - Schedule</h1>
 
 ## 🎉 Scheduling Progress
     전체 기간   : 약 1개월
@@ -47,7 +46,6 @@
     etc...
 
 # Ⅱ. 회의록
-<h1 align='center'>Only-One Team - Meeting Docs</h1>
 
 ## ▶ 8.3. Meeting  1차 회의 - < 프로젝트 흐름 및 역할 분배 >
     Date : 2021. 08. 03.
