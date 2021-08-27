@@ -47,7 +47,7 @@
 
 # Ⅱ. 회의록
 
-## ▶ 8.3. Meeting  1차 회의 - < 프로젝트 흐름 및 역할 분배 >
+## ▶ 8.3. 1차 Meeting - < 프로젝트 흐름 및 역할 분배 >
     Date : 2021. 08. 03.
     participants : CMD_Only-One Team(3) + 민준
 
@@ -77,7 +77,7 @@
 
     5. 다음 회의 일정 : 2021.08.16 13:00pm
 
-## ▶ 8.17. Meeting 2차 회의 - < 프로젝트 참여자 변동 >
+## ▶ 8.17. 2차 Meeting - < 프로젝트 참여자 변동 >
     Date : 2021. 08. 17.
     participants : CMD_Only-One Team(3) + 민준
 
@@ -93,7 +93,7 @@
 
     4. 다음 회의 일정 : 2021.08.18 1:20pm
 
-## ▶ 8.18. Meeting 3차 회의 - < 일정 재조정 및 역할 재분배 >
+## ▶ 8.18. 3차 Meeting - < 일정 재조정 및 역할 재분배 >
     Date : 2021. 08. 18.
     participants : CMD_Only-One Team(3)
 
@@ -134,7 +134,7 @@
    
     6. 다음 회의 일정 : 2021.08.22 3:00pm
 
-## ▶ 8.20. Meeting 긴급 회의 - < 디자인 상세 정보 설정 >
+## ▶ 8.20. 긴급 Meeting - < 디자인 상세 정보 설정 >
     Date : 2021. 08. 20.
     participants : CMD_Only-One Team(3)
 
@@ -152,7 +152,7 @@
 
     4. 다음 회의 일정 : 2021.08.22 3:00pm
 
-## ▶ 8.22. Meeting 4차 회의 - < 테스트 후 피드백 내용 정리 > 
+## ▶ 8.22. 4차 Meeting - < 테스트 후 피드백 내용 정리 > 
     Date : 2021. 08. 22.
     participants : CMD_Only-One Team(3)
 
@@ -174,7 +174,7 @@
 
     4. 다음 회의 일정 : 2021.08.27 2:30pm
 
-## ▶ 8.27. Meeting 5차 회의 - < 위키 정리 역할 분배 > 
+## ▶ 8.27. 5차 Meeting - < 위키 정리 역할 분배 > 
     Date : 2021. 08. 27.
     participants : CMD_Only-One Team(3)
 
