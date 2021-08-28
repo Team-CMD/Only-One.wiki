@@ -23,6 +23,8 @@ ___
         * py-installer
         * PIL
         * Any other Modules..
+  #### 👓 Designing Stacks 
+    - Figma 
 ___ 
 ## 😝 프로젝트에 임하는 각오!
 
