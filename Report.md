@@ -186,6 +186,21 @@
 
 # Ⅲ. Issue & PR history
 
+ ## ▶ 목차
+    - 8.18. 1st Issue - < CardImage 함수 내용 변경 >
+    - 8.18. 2nd Isuue - < 카드 이미지가 들어가있는 파일 이름 변경 요청 >
+    - 8.20. 3rd Isuue - < Please open branch personal working space for everyone :) >
+    - 8.20. 4th Isuue - < Suggest to change our Project Title >
+    - 8.20. 5th Isuue - < Python Library Tkinter button component customizing test >
+    - 8.22. 6th Isuue - < Please create our project exe file >
+    - 8.23. 7th Isuue - < Design Part Merge Successed! >
+    - 8.24. 8th Isuue - < I find bug! >
+    - 8.25. 9th Isuue - < rule update >
+    - 8.25. 10th Isuue - < 디자인 수정 요청 >
+    - 8.25. 11th Isuue - < Upload exefile >
+    - 8.25. 12th Isuue - < Can I ask some question about change repository title. >
+    - 8.25. 13th Isuue - < When we start to write Project Wiki? >
+
 ## ▶ 8.18. 1st Issue - < CardImage 함수 내용 변경 >
     Date : 2021. 08. 18.
     Writer: HS98094
