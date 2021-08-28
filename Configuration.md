@@ -2,10 +2,13 @@
 
 # 📑 Requirements (기능 요구서)
 ## **🏷️ Index**
-> Ⅰ. [프로젝트 목표](https://github.com/Team-CMD/Only-One/wiki/Configuration#Ⅰ.-프로젝트-목표)  
-> Ⅱ. [사용 기술스택](https://github.com/Team-CMD/Only-One/wiki/Configuration#Ⅱ.-사용-기술스택)  
-> Ⅲ. [기능의 중요도 구분](https://github.com/Team-CMD/Only-One/wiki/Configuration#Ⅲ.-기능의-중요도-구분)  
-> Ⅳ. [프로젝트 일정](https://github.com/Team-CMD/Only-One/wiki/Configuration#Ⅳ.-프로젝트-일정)  
+- [Ⅰ. 프로젝트 목표](#Ⅰ.-프로젝트-목표)
+- [Ⅱ. 사용 기술스택](#Ⅱ.-사용-기술스택)
+  * [Skill Stack ▼](#skill-stack--)
+- [Ⅲ. 기능의 중요도 구분](#Ⅲ.-기능의-중요도-구분)
+  * [Function Category ▼](#function-category--)
+- [Ⅳ. 프로젝트 일정](#Ⅳ.-프로젝트-일정)
+
 ## Ⅰ. 프로젝트 목표
 ------------------------------------------------------------------------------------------
 - 프로젝트 명 : Only-One
