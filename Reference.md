@@ -2,7 +2,12 @@
 
 ## Python 참고자료
 ▶ [Tkinter 사용법](https://076923.github.io/posts/Python-tkinter-2/)  
+▶ [파일 절대경로 불러오기](https://m.blog.naver.com/PostView.naver?isHttpsRedirect=true&blogId=dsz08082&logNo=221422878011)  
 ▶ [Tkinter Label에 이미지 불러오기](https://grimb.tistory.com/79)  
+▶ [Tkinter Button에 이벤트 발생](https://076923.github.io/posts/Python-tkinter-3/)  
+▶ [Tkinter Button에 이미지 불러오기](https://m.post.naver.com/viewer/postView.nhn?volumeNo=28975152&memberNo=11439725)  
+▶ [Tkinter Canvas에 이미지 그리기](https://icodebroker.tistory.com/4332)  
+▶ [Tkinter 새로운 팝업 창 생성](https://076923.github.io/posts/Python-tkinter-24/)  
 ▶ [Python exe 실행 파일 만드는 법](https://www.youtube.com/watch?v=Es1fQqqxIFQ&t=1042s&ab_channel=%EB%82%98%EB%8F%84%EC%BD%94%EB%94%A9)  
 
 ## Wiki 참고자료
