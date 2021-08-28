@@ -13,13 +13,3 @@
 **지식과 경험으로 프로젝트를 돕는다, `JH9892`!**
 
     Tell your Story
----  
-# 📚 Episode of **`"Only One"`**
-
-- Episode of **`" Team Building "`**
-- Episode of **`" First Meeting "`**
-- Episode of **`" Another Episode 01 "`**
-- Episode of **`" Another Episode 02 "`**
-- Episode of **`" Another Episode 03 "`**
-- Episode of **`" etc... "`**
-
